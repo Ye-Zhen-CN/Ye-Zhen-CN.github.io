@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Ye-Zhen<br><span>(叶振)</span>"
-  avatar           : "images/avatar.jpg"
+  avatar           : "images/avatar.jpg?v=2"
   bio              : "Ph.D. Student at East China Normal University"
   location         : "Shanghai, China"
   employer         : "East China Normal University"
