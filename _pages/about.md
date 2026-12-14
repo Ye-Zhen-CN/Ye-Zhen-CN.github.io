@@ -38,4 +38,4 @@ You can find my publications and citation records on [Google Scholar](https://sc
 - Details will be updated soon.
 
 # 💻 Internships
-- Details will be updated soon.
+- *2026.06 - 2026.09*, **上海赛力斯凤凰技术有限公司 (Shanghai Seres Phoenix Technology Co., Ltd.)**, 赛力斯 SH 项目算法岗 (Algorithm Intern, SH Project). 工作内容：自动驾驶系统开发 (Autonomous Driving System Development).
