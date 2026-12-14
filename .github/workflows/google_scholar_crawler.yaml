@@ -1,8 +1,9 @@
 name: Get Citation Data
 
+# Google Scholar may return 403 to GitHub-hosted runners. The workflow keeps
+# the last successful citation data when a request fails.
 on:
   workflow_dispatch:
-  page_build:
   schedule:
     - cron: '0 8 * * *'
 
