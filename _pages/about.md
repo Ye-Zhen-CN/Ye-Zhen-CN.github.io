@@ -16,7 +16,7 @@ I am a Ph.D. student at [East China Normal University](https://www.ecnu.edu.cn/)
 - Autonomous Driving Systems
 - Multi-Agent Reinforcement Learning
 
-You can find my publications and citation records on [Google Scholar](https://scholar.google.com/citations?user=RZzAuJUAAAAJ). My work has received <strong><span id='total_cit'>8</span></strong> citations so far.
+You can find my publications and citation records on [Google Scholar](https://scholar.google.com/citations?user=RZzAuJUAAAAJ) and [ORCID](https://orcid.org/0009-0005-5941-5520). My work has received <strong><span id='total_cit'>8</span></strong> citations so far.
 
 # 🔥 News
 - *2026.12*: 🎉 My personal homepage is now online. Welcome!
@@ -32,7 +32,7 @@ You can find my publications and citation records on [Google Scholar](https://sc
 - Details will be updated soon.
 
 # 📖 Educations
-- *Present*, Ph.D. student, East China Normal University, Shanghai, China.
+- *2023 - 2027 (expected)*, Ph.D. student in Software Engineering, East China Normal University, Shanghai, China.
 
 # 💬 Invited Talks
 - Details will be updated soon.
