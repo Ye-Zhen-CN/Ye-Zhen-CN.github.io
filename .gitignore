@@ -2,6 +2,6 @@ _site/
 .jekyll-cache/
 .sass-cache/
 .bundle/
-vendor/
+/vendor/
 push.sh
 .DS_Store
