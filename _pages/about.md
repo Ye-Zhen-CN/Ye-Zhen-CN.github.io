@@ -35,7 +35,8 @@ You can find my publications and citation records on [Google Scholar](https://sc
 - *2023 - 2027 (expected)*, Ph.D. student in Software Engineering, East China Normal University, Shanghai, China.
 
 # 💬 Invited Talks
-- Details will be updated soon.
+- *2025.01.19*, "基于 SML4ADS2.0 的自动驾驶场景建模与边缘关键场景生成方法 (Autonomous Driving Scenario Modeling and Edge-Critical Scenario Generation Method Based on SML4ADS2.0)", 江苏师范大学智能软件工程研究所 (JSNUISEI) 智能软件工程博士生创新论坛, online (Tencent Meeting). \| [\[news\]](https://mp.weixin.qq.com/s/Dzru99RpC9d9zZmFsaD1sg)
+- *2024.11.16*, "基于 SML4ADS2.0 的自动驾驶场景建模与边缘关键场景生成方法 (Autonomous Driving Scenario Modeling and Edge-Critical Scenario Generation Method Based on SML4ADS2.0)", 2024 CCF中国软件大会 (CCF ChinaSoft 2024) 形式化专刊汇报, 西安高新国际会议中心, 西安, 中国. \| [\[paper\]](https://jos.org.cn/josen/article/abstract/7348)
 
 # 💻 Internships
 - *2026.06 - 2026.09*, **上海赛力斯凤凰技术有限公司 (Shanghai Seres Phoenix Technology Co., Ltd.)**, 赛力斯 SH 项目算法岗 (Algorithm Intern, SH Project). 工作内容：自动驾驶系统开发 (Autonomous Driving System Development).
