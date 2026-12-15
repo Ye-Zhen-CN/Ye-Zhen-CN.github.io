@@ -30,7 +30,6 @@ You can find my publications and citation records on [Google Scholar](https://sc
 
 # 🎖 Honors and Awards
 - *2021.11*, 全国大学生软件测试大赛省赛（江苏赛区）嵌入式测试个人赛优胜奖 (Excellence Award, Embedded Testing Individual Competition, Jiangsu Division, 2021 National College Student Software Testing Competition; Certificate No. 2021GN32A3018).
-- *2021*, 江苏师范大学研究生二等学业奖学金 (Second-Class Graduate Academic Scholarship, Jiangsu Normal University).
 - *2021.04*, 计算机软件著作权：电商数据分析平台 V1.0 (Software Copyright: E-commerce Data Analysis Platform V1.0), Registration No. 2021SR0571720.
 
 # 📖 Educations
