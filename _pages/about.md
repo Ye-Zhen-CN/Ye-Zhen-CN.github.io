@@ -34,6 +34,7 @@ You can find my publications and citation records on [Google Scholar](https://sc
 # 📖 Educations
 - *2023 - 2027 (expected)*, Ph.D. student in Software Engineering, East China Normal University, Shanghai, China.
 - *2020 - 2023*, M.S. in Software Engineering, Jiangsu Normal University, Xuzhou, China.
+- *2016 - 2020*, B.Eng. in Internet of Things, Jiangsu University, Zhenjiang, China.
 
 # 💬 Invited Talks
 - *2025.01.19*, "基于 SML4ADS2.0 的自动驾驶场景建模与边缘关键场景生成方法 (Autonomous Driving Scenario Modeling and Edge-Critical Scenario Generation Method Based on SML4ADS2.0)", 江苏师范大学智能软件工程研究所 (JSNUISEI) 智能软件工程博士生创新论坛, online (Tencent Meeting). \| [\[news\]](https://mp.weixin.qq.com/s/Dzru99RpC9d9zZmFsaD1sg)
