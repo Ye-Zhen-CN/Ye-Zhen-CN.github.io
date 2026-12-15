@@ -29,7 +29,9 @@ You can find my publications and citation records on [Google Scholar](https://sc
 - [Modeling and Verification for CPS Space-Time Safety](https://doi.org/10.1109/ICFTIC57696.2022.10075188), **Zhen Ye**, Yi Zhu, Jinyong Wang, Xiaoying Chen, **2022 4th International Conference on Frontiers Technology of Information and Computer (ICFTIC)**, 2022. <span class='show_paper_citations' data='RZzAuJUAAAAJ:u5HHmVD_uO8C'></span>
 
 # 🎖 Honors and Awards
-- Details will be updated soon.
+- *2021.11*, 全国大学生软件测试大赛省赛（江苏赛区）嵌入式测试个人赛优胜奖 (Excellence Award, Embedded Testing Individual Competition, Jiangsu Division, 2021 National College Student Software Testing Competition; Certificate No. 2021GN32A3018).
+- *2021*, 江苏师范大学研究生二等学业奖学金 (Second-Class Graduate Academic Scholarship, Jiangsu Normal University).
+- *2021.04*, 计算机软件著作权：电商数据分析平台 V1.0 (Software Copyright: E-commerce Data Analysis Platform V1.0), Registration No. 2021SR0571720.
 
 # 📖 Educations
 - *2023 - 2027 (expected)*, Ph.D. student in Software Engineering, East China Normal University, Shanghai, China.
