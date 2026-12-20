@@ -1,11 +1,11 @@
 name: Get Citation Data
 
-# Google Scholar may return 403 to GitHub-hosted runners. The workflow keeps
-# the last successful citation data when a request fails.
+# Google Scholar may return 403 to GitHub-hosted runners.
+# Daily fetching is handled locally by launchd (com.yezhen.scholar-crawler);
+# this workflow is kept for manual dispatch only.
+
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 8 * * *'
 
 permissions:
   contents: write
