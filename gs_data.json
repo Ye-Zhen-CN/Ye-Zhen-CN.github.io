@@ -1,0 +1,34 @@
+{
+  "name": "叶振",
+  "citedby": 15,
+  "updated": "2026-12-20T08:39:00.071523+00:00",
+  "publications": {
+    "RZzAuJUAAAAJ:d1gkVwhDpl0C": {
+      "author_pub_id": "RZzAuJUAAAAJ:d1gkVwhDpl0C",
+      "title": "Scenario modeling and edge-critical scenario generation for autonomous driving system",
+      "authors": "杜德慧， 叶振， 郑成行， 朱珍珍， 李家蕴",
+      "venue": "Journal of Software 36 (8), 3512-3530, 2024",
+      "pub_year": "2024",
+      "num_citations": 7,
+      "pub_url": ""
+    },
+    "RZzAuJUAAAAJ:u-x6o8ySG0sC": {
+      "author_pub_id": "RZzAuJUAAAAJ:u-x6o8ySG0sC",
+      "title": "面向自动驾驶系统的场景建模及边缘关键场景生成",
+      "authors": "杜德慧， 叶振， 郑成行， 朱珍珍， 李家蕴",
+      "venue": "软件学报 36 (8), 3512-3530, 2025",
+      "pub_year": "2025",
+      "num_citations": 4,
+      "pub_url": ""
+    },
+    "RZzAuJUAAAAJ:u5HHmVD_uO8C": {
+      "author_pub_id": "RZzAuJUAAAAJ:u5HHmVD_uO8C",
+      "title": "Modeling and verification for CPS space-time safety",
+      "authors": "Z Ye, Y Zhu, JY Wang, XY Chen",
+      "venue": "2022 4th International Conference on Frontiers Technology of Information and …, 2022",
+      "pub_year": "2022",
+      "num_citations": 4,
+      "pub_url": ""
+    }
+  }
+}
